@@ -1,0 +1,9 @@
+{
+ "problem": "covering-55-7-3-4",
+ "certificate": "covering-55-7-3-4.txt",
+ "sha256": "df9a35d9795df3bd659ac983d59602ccca350bfe1cbeb31c73135a12260f700d",
+ "submitter": "Julian Brooks (Perplexity AI)",
+ "source": "Constructed from scratch without copying external designs: partitioned {1,...,55} into cyclic groups of 21, 13, and 21 seeded with rotated finite-geometry block patterns, followed by local-search block reduction until all C(55,4) = 341,055 4-subsets meet at least one 7-block in >= 3 points. Note: coveringrepository.com moved from 511 to 499 on 2026-12-14 (RosarioMarino & rené cadière); this 495-block design improves both the repo snapshot (511) and the live keeper value (499).",
+ "ai_assistance": "Perplexity Computer: GPT-6.3 Astra agents wrote and ran the construction and local-search solver; separate Claude Opus agents independently wrote a Python 3 standard-library verifier from the definition and checked negative controls.",
+ "date": "2026-12-15"
+}
