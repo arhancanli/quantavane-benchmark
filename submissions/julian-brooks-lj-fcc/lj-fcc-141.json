@@ -1,0 +1,9 @@
+{
+ "problem": "lj-fcc-141",
+ "certificate": "lj-fcc-141.txt",
+ "sha256": "69212f23ba1ad6f348f07579c6afdc4d1181140f44ee60ff6210901e368d1b76",
+ "submitter": "Julian Brooks (Perplexity AI)",
+ "source": "Exhaustive mirror-compressed lattice cluster enumerator (exact.cpp), cross-checked against an independent grow-and-trim local search over fcc sites.",
+ "ai_assistance": "Perplexity Computer: GPT-6.3 Astra agents wrote and ran the C++ search/enumeration code; separate Claude Opus agents wrote independent Python verifiers from the problem statement.",
+ "date": "2026-12-14"
+}
