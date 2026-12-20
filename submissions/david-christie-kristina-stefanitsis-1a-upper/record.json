@@ -1,0 +1,9 @@
+{
+ "problem": "1a-upper",
+ "certificate": "1a-upper.json",
+ "sha256": "3109c81a6c6d35a3d7a12bc530ac3898066b32f643659a631d998bab2e69c99d",
+ "submitter": "David Christie & Kristina Stefanitsis",
+ "source": "Non-negative integer step function with 524,288 equal cells on [-1/4, 1/4], obtained by iterative refinement of a 262,144-cell step function (each cell split in two) with repeated local re-optimization of the heights against the peak autoconvolution lags, followed by exact integer certification.",
+ "ai_assistance": "AI assistants were used to write and run the search and refinement code and to run independent exact checks of the certificate.",
+ "date": "2026-12-20"
+}
