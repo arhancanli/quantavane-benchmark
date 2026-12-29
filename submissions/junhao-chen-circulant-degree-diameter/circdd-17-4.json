@@ -1,0 +1,9 @@
+{
+ "problem": "circdd-17-4",
+ "certificate": "circdd-17-4.txt",
+ "sha256": "0c9ece71dec7645548d7ba378f9c343f139bec49d0a9328d224199f868dc7fe8",
+ "submitter": "Junhao Chen (@yisuanwang, SIGS, Tsinghua University)",
+ "source": "Circulant graph C_1960 of degree 17 and diameter <= 4 with jumps [1, 366, 378, 450, 489, 554, 686, 762, 980], found by a parallel C++ full-neighborhood 1-jump tabu search with 64-bit bit-parallel BFS.",
+ "ai_assistance": "A language model helped write the C++ search programs and independent Python verification scripts; all certificates were found by running the C++ programs on CPU and verified deterministically.",
+ "date": "2026-12-29"
+}

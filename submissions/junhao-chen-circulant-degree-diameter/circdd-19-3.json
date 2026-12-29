@@ -1,0 +1,9 @@
+{
+ "problem": "circdd-19-3",
+ "certificate": "circdd-19-3.txt",
+ "sha256": "08b8d3a87182136a72451b629943c81b70529bdc973e6411597f78693ccaa7c5",
+ "submitter": "Junhao Chen (@yisuanwang, SIGS, Tsinghua University)",
+ "source": "Circulant graph C_728 of degree 19 and diameter <= 3 with jumps [1, 71, 119, 144, 157, 162, 225, 236, 337, 364], found by a parallel C++ full-neighborhood 1-jump tabu search with 64-bit bit-parallel BFS.",
+ "ai_assistance": "A language model helped write the C++ search programs and independent Python verification scripts; all certificates were found by running the C++ programs on CPU and verified deterministically.",
+ "date": "2026-12-29"
+}

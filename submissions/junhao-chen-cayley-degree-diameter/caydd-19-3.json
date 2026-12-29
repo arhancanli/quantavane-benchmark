@@ -1,0 +1,9 @@
+{
+ "problem": "caydd-19-3",
+ "certificate": "caydd-19-3.txt",
+ "sha256": "53d13d62b157e28630c0ce11263231e7187419ec231a2d00d3123b96acfa341f",
+ "submitter": "Junhao Chen (@yisuanwang, SIGS, Tsinghua University)",
+ "source": "Cayley graph of order 1780 on the semidirect product Z_4 x|_144 Z_445 (degree 19, diameter <= 3), found by a parallel C++ simulated annealing and exhaustive 1-generator local-search solver over finite semidirect products Z_m x|_a Z_n using bit-parallel BFS.",
+ "ai_assistance": "A language model helped write the C++ search programs and independent Python verification scripts; all certificates were found by running the C++ programs on CPU and verified deterministically.",
+ "date": "2026-12-29"
+}

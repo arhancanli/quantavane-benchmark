@@ -1,0 +1,9 @@
+{
+ "problem": "caydd-20-3",
+ "certificate": "caydd-20-3.txt",
+ "sha256": "29c74b8df81ec4d73f403c0fa5b1ee57c4e67ef54b793e975e644ce3d064b434",
+ "submitter": "Junhao Chen (@yisuanwang, SIGS, Tsinghua University)",
+ "source": "Cayley graph of order 2058 on the semidirect product Z_3 x|_361 Z_686 (degree 20, diameter <= 3), found by a parallel C++ simulated annealing and exhaustive 1-generator local-search solver over finite semidirect products Z_m x|_a Z_n using bit-parallel BFS.",
+ "ai_assistance": "A language model helped write the C++ search programs and independent Python verification scripts; all certificates were found by running the C++ programs on CPU and verified deterministically.",
+ "date": "2026-12-29"
+}
