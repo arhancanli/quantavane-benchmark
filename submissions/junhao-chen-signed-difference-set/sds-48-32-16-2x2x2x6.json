@@ -1,0 +1,9 @@
+{
+ "problem": "sds-48-32-16-2x2x2x6",
+ "certificate": "sds-48-32-16-2x2x2x6.txt",
+ "sha256": "68d3b937a60f4a3d3aeb6499456657e0f9906e6573876f6f7dca5a8fd8682f61",
+ "submitter": "Junhao Chen (@yisuanwang, SIGS, Tsinghua University)",
+ "source": "Signed (48, 32, 16) difference set in Z_2 x Z_2 x Z_2 x Z_6 (Z_2^4 x Z_3), found by a parallel C++ O(v) incremental-autocorrelation full-neighborhood swap tabu search and simulated annealing solver.",
+ "ai_assistance": "A language model helped write the C++ search programs and independent Python verification scripts; all certificates were found by running the C++ programs on CPU and verified deterministically.",
+ "date": "2026-12-29"
+}

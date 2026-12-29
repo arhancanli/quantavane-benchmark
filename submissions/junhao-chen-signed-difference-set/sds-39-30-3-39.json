@@ -1,0 +1,9 @@
+{
+ "problem": "sds-39-30-3-39",
+ "certificate": "sds-39-30-3-39.txt",
+ "sha256": "b9310eadb2be2f4b2726b449bf0a38da347e599c073bf05bf3804043db8272d4",
+ "submitter": "Junhao Chen (@yisuanwang, SIGS, Tsinghua University)",
+ "source": "Signed (39, 30, 3) difference set in Z_39 (Z_3 x Z_13), found by a parallel C++ O(v) incremental-autocorrelation full-neighborhood swap tabu search and simulated annealing solver.",
+ "ai_assistance": "A language model helped write the C++ search programs and independent Python verification scripts; all certificates were found by running the C++ programs on CPU and verified deterministically.",
+ "date": "2026-12-29"
+}
